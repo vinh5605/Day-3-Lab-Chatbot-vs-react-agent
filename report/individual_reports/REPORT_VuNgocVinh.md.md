@@ -156,8 +156,6 @@ export default defineConfig({
 
 Trong lab này, sự khác biệt rõ ràng nhất giữa Chatbot và ReAct Agent nằm ở khả năng **định vị vấn đề theo ngữ cảnh thực tế**. Một Chatbot thuần túy nhận câu hỏi "tại sao localhost không kết nối được?" và trả về danh sách giải pháp tổng quát (firewall, antivirus, port conflict). Ngược lại, ReAct Agent sử dụng `Thought` block để lý luận có cấu trúc:
 
-> *"Vite báo ready, nhưng browser refused → không phải lỗi code. Có thể là firewall hoặc port binding issue. Cần quan sát trạng thái network thực tế bằng `netstat` trước khi đề xuất fix."*
-
 `Thought` block buộc agent phải **justify hành động tiếp theo**, thay vì đưa ra câu trả lời phản xạ. Điều này tương tự Chain-of-Thought prompting nhưng có vòng phản hồi từ môi trường thực.
 
 ### 2. Reliability — Khi Agent Thực Sự Tệ Hơn Chatbot
